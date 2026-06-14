@@ -1,0 +1,22 @@
+# raw broker exports & private working sets — never published (PAN, client codes, bank refs)
+raw/
+work/
+*.xlsx
+
+# python build artifacts
+__pycache__/
+*.pyc
+
+# OS / editor / OneDrive cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
+*.swp
+.ipynb_checkpoints/
+
+# session scratch / write-test artifacts (mount blocks deletion; harmless, never publish)
+.synctest_bash
+.wtest
